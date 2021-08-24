@@ -1,6 +1,4 @@
-packadd! dracula
 syntax enable
-colorscheme dracula
 
 syntax on
 set noerrorbells
@@ -37,10 +35,12 @@ set omnifunc=syntaxcomplete#Complete
 
 "--Plugins (using junegunn/vim-plug --"
 call plug#begin('~/.vim/plugged')
+Plug 'gruvbox-community/gruvbox'
 Plug 'leafgarland/typescript-vim'
 Plug 'vim-utils/vim-man'
 Plug 'git@github.com:kien/ctrlp.vim.git'
 Plug 'git@github.com:Valloric/YouCompleteMe.git'
+Plug 'neoclide/coc.nvim', {'branch': 'release'}
 Plug 'mbbill/undotree'
 Plug 'ternjs/tern_for_vim', { 'do' : 'npm install' }
 Plug 'preservim/nerdtree' | 
@@ -48,7 +48,11 @@ Plug 'preservim/nerdtree' |
 Plug 'ryanoasis/vim-devicons'
 Plug 'mattn/emmet-vim'
 Plug 'ap/vim-css-color'                            " Color previews for CSS
+Plug 'OmniSharp/omnisharp-vim'
 call plug#end()
+
+colorscheme gruvbox
+#highlight Normal guibg=none
 
 let mapleader = " "
 nnoremap <leader>wh :wincmd h<CR>
@@ -69,7 +73,8 @@ nnoremap <silent> <Leader>gf :YcmCompleter FixIt<CR>
 nnoremap <leader>n :NERDTreeFocus<CR>
 nnoremap <C-n> :NERDTree<CR>
 nnoremap <C-t> :NERDTreeToggle<CR>
-nnoremap <C-f> :NERDTreeFind<CR>
+"Turned this one off because it interferes with using ctrl+f and ctrl+b to make larger file jumps"
+" nnoremap <C-f> :NERDTreeFind<CR> "
 
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 " => Open terminal inside Vim
