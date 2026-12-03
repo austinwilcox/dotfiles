@@ -1,5 +1,5 @@
 [Unit]
-Description=KMonad keyboard remapper (colemak-dh extend + homerow mods)
+Description=KMonad keyboard remapper (colemak-dh extend)
 Documentation=https://github.com/kmonad/kmonad
 After=systemd-udev-settle.service
 Wants=systemd-udev-settle.service
@@ -8,7 +8,7 @@ Wants=systemd-udev-settle.service
 Type=simple
 # Root-owned copies only (see install-systemd.sh). Never point a root service
 # at files in $HOME: anything running as the user could swap them for root code.
-ExecStart=/usr/local/bin/kmonad /etc/kmonad/colemak-dh-extend-ansi-homerow.kbd
+ExecStart=/usr/local/bin/kmonad /etc/kmonad/colemak-dh-extend-ansi.kbd
 # The built-in keyboard may not be enumerated yet at boot, and unplug/replug
 # of an external board kills kmonad. Keep retrying instead of giving up.
 Restart=always

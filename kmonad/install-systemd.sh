@@ -12,11 +12,11 @@ set -euo pipefail
 
 DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 BIN_SRC="${1:-$DOTFILES_DIR/kmonad}"
-KBD_SRC="$DOTFILES_DIR/kmonad-layouts/colemak-dh-extend-ansi-homerow.kbd"
+KBD_SRC="$DOTFILES_DIR/kmonad-layouts/colemak-dh-extend-ansi.kbd"
 UNIT_SRC="$DOTFILES_DIR/kmonad.service"
 
 BIN_DST=/usr/local/bin/kmonad
-KBD_DST=/etc/kmonad/colemak-dh-extend-ansi-homerow.kbd
+KBD_DST=/etc/kmonad/colemak-dh-extend-ansi.kbd
 UNIT_DST=/etc/systemd/system/kmonad.service
 CRONTAB=/etc/crontab
 

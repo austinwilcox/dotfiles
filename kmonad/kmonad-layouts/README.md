@@ -10,22 +10,25 @@ to Colemak Mod-dh. **To have it start automatically, use the systemd service
 below instead of leaving a terminal open.**
 
 ## Linux autostart (systemd)
-`kmonad.service` in this directory is a system unit that runs the homerow
+`kmonad.service` in this directory is a system unit that runs the colemak-dh
 layout as root. Install it once:
 
 ```shell
 sudo /home/austin/.dotfiles/kmonad/install-systemd.sh
 ```
 
-That symlinks the unit into `/etc/systemd/system/`, deletes the old
-`@reboot ... kmonad` line from `/etc/crontab` (keeping a backup), kills the
-cron-started instance, and enables + starts the service.
+That copies the binary to `/usr/local/bin/kmonad`, the layout to
+`/etc/kmonad/`, and the unit to `/etc/systemd/system/`, all root-owned, so
+nothing running as your user can change what the root service runs. It also
+deletes the old `@reboot ... kmonad` line from `/etc/crontab` (keeping a
+backup) and enables + restarts the service. The binary is not in git: put a
+release build at `kmonad/kmonad` or pass its path as the first argument.
 
 Day-to-day:
 
 ```shell
 systemctl status kmonad         # is it running
-sudo systemctl restart kmonad   # pick up .kbd edits
+sudo ./install-systemd.sh       # pick up .kbd or unit edits (re-copies them)
 sudo systemctl stop kmonad      # back to the raw QWERTY keyboard
 journalctl -u kmonad -f         # logs, e.g. wrong input device
 ```
