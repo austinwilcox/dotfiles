@@ -9,3 +9,6 @@ xmonad.o
 
 # kmonad binary: download from releases, installed to /usr/local/bin by kmonad/install-systemd.sh
 kmonad/kmonad
+
+# SSH config lives only in ~/.ssh, never in this public repo
+.ssh/
