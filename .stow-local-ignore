@@ -1,5 +1,10 @@
-  .config/leftwm/themes.toml
-  .config/nvim/lazy-lock.json
-  .config/leftwm/themes/current
-  .git
-  .gitignore
+# Perl regexes. This file replaces stow's built-in ignore list, so repeat the basics.
+\.git
+\.gitignore
+\.stow-local-ignore
+^/readme\.md
+^/LICENSE
+^/kmonad
+^/work
+^/bashScripts
+\.config/nvim/lazy-lock\.json

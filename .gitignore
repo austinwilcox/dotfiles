@@ -3,3 +3,9 @@ xmonad.o
 .config/nvim/lazy-lock.json
 .config/beekeeper-studio/*
 !.config/beekeeper-studio/.beekeeper.vimrc
+
+# Auto-synced Claude skills (managed by Claude, not hand-edited)
+.claude/skills/synced/
+
+# kmonad binary: download from releases, installed to /usr/local/bin by kmonad/install-systemd.sh
+kmonad/kmonad
