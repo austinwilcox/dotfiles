@@ -9,41 +9,47 @@ return {
     "nvim-telescope/telescope.nvim",
   },
   config = function()
-    require("obsidian").setup({
-      workspaces = {
-        {
-          name = "personal",
-          path = "~/Zettelkasten-V2",
-          overrides = {
-            templates = { folder = "Templates" },
-            daily_notes = { folder = "10-journals" },
-          },
-        },
-        {
-          name = "arbinger",
-          path = "~/ArbingerObsidianVault",
-          overrides = {
-            templates = { folder = "Templates" },
-            daily_notes = { folder = "Daily" },
-          },
-        },
-        {
-          name = "blog",
-          path = "~/theaustinwilcox",
-          overrides = {
-            templates = { folder = "templates" },
-            daily_notes = { folder = vim.NIL },
-          },
-        },
-        {
-          name = "blog-src",
-          path = "~/Software/theAustinWilcox",
-          overrides = {
-            templates = { folder = "templates" },
-            daily_notes = { folder = vim.NIL },
-          },
+    -- Vaults differ per machine; obsidian.nvim errors on a missing path, so
+    -- only register the ones that exist here.
+    local workspaces = vim.tbl_filter(function(ws)
+      return vim.fn.isdirectory(vim.fn.expand(ws.path)) == 1
+    end, {
+      {
+        name = "personal",
+        path = "~/Zettelkasten-V2",
+        overrides = {
+          templates = { folder = "Templates" },
+          daily_notes = { folder = "10-journals" },
         },
       },
+      {
+        name = "arbinger",
+        path = "~/ArbingerObsidianVault",
+        overrides = {
+          templates = { folder = "Templates" },
+          daily_notes = { folder = "Daily" },
+        },
+      },
+      {
+        name = "blog",
+        path = "~/theaustinwilcox",
+        overrides = {
+          templates = { folder = "templates" },
+          daily_notes = { folder = vim.NIL },
+        },
+      },
+      {
+        name = "blog-src",
+        path = "~/Software/theAustinWilcox",
+        overrides = {
+          templates = { folder = "templates" },
+          daily_notes = { folder = vim.NIL },
+        },
+      },
+    })
+
+    require("obsidian").setup({
+      workspaces = workspaces,
       note_id_func = function(title)
         local suffix = ""
         if title ~= nil then
