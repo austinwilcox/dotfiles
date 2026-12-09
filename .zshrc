@@ -160,3 +160,5 @@ export PATH="$HOME/.deno/bin:$PATH"
 
 fpath=(~/.zsh/completions $fpath)
 autoload -Uz compinit && compinit
+
+. "$HOME/.local/share/../bin/env"

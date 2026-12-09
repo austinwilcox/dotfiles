@@ -1,0 +1,90 @@
+2026-11-07T04:38:21.254667Z  INFO herdr::api::server: api server listening path=/home/austin/.config/herdr/herdr.sock
+2026-11-07T04:38:21.256076Z  INFO herdr::persist::io: session file is missing event="persist.restore" subsystem="persist" outcome="missing" path=/home/austin/.config/herdr/session.json
+2026-11-07T04:38:21.256146Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=50000000
+2026-11-07T04:38:21.312303Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-07T04:38:21.312826Z  INFO herdr::server::headless: client protocol socket listening path=/home/austin/.config/herdr/herdr-client.sock
+2026-11-07T04:38:21.312888Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/home/austin/.config/herdr/herdr.sock client_socket=/home/austin/.config/herdr/herdr-client.sock
+2026-11-07T04:38:21.312928Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=1541
+2026-11-07T04:38:21.712293Z  INFO herdr::logging: update available event="update.available" subsystem="update" outcome="ok" version="0.9.5"
+2026-11-07T04:38:21.712340Z  INFO herdr::update: new stable build available at https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-linux-x86_64
+2026-11-07T04:38:21.712534Z  INFO herdr::update: auto-update check: 0.9.5 available, waiting for explicit install
+2026-11-25T17:50:42.573161Z  INFO herdr::server::headless::lifecycle: server shutdown initiated
+2026-11-25T17:50:42.623267Z  INFO herdr::server::headless::lifecycle: completing server shutdown
+2026-11-25T17:50:42.623364Z  INFO herdr::logging: session cleared event="persist.clear" subsystem="persist" outcome="ok" path=/home/austin/.config/herdr/session.json
+2026-11-25T17:50:42.623370Z  INFO herdr::server::headless: headless server exiting
+2026-11-25T17:50:42.623718Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=1541
+2026-11-25T17:53:11.327101Z  INFO herdr::api::server: api server listening path=/home/austin/.config/herdr/herdr.sock
+2026-11-25T17:53:11.328201Z  INFO herdr::persist::io: session file is missing event="persist.restore" subsystem="persist" outcome="missing" path=/home/austin/.config/herdr/session.json
+2026-11-25T17:53:11.328232Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=50000000
+2026-11-25T17:53:11.555579Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T17:53:11.555948Z  INFO herdr::server::headless: client protocol socket listening path=/home/austin/.config/herdr/herdr-client.sock
+2026-11-25T17:53:11.555990Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/home/austin/.config/herdr/herdr.sock client_socket=/home/austin/.config/herdr/herdr-client.sock
+2026-11-25T17:53:11.556013Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=1368
+2026-11-25T17:53:11.786953Z  INFO herdr::logging: update available event="update.available" subsystem="update" outcome="ok" version="0.9.5"
+2026-11-25T17:53:11.786980Z  INFO herdr::update: new stable build available at https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-linux-x86_64
+2026-11-25T17:53:11.787724Z  INFO herdr::update: auto-update check: 0.9.5 available, waiting for explicit install
+2026-11-25T17:53:43.649461Z  INFO herdr::server::headless::lifecycle: server shutdown initiated
+2026-11-25T17:53:43.699627Z  INFO herdr::server::headless::lifecycle: completing server shutdown
+2026-11-25T17:53:43.699761Z  INFO herdr::logging: session cleared event="persist.clear" subsystem="persist" outcome="ok" path=/home/austin/.config/herdr/session.json
+2026-11-25T17:53:43.699770Z  INFO herdr::server::headless: headless server exiting
+2026-11-25T17:53:43.700685Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=1368
+2026-11-25T17:53:52.824512Z  INFO herdr::api::server: api server listening path=/home/austin/.config/herdr/herdr.sock
+2026-11-25T17:53:52.825261Z  INFO herdr::persist::io: session file is missing event="persist.restore" subsystem="persist" outcome="missing" path=/home/austin/.config/herdr/session.json
+2026-11-25T17:53:52.825296Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=50000000
+2026-11-25T17:53:52.881704Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T17:53:52.881970Z  INFO herdr::server::headless: client protocol socket listening path=/home/austin/.config/herdr/herdr-client.sock
+2026-11-25T17:53:52.882001Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/home/austin/.config/herdr/herdr.sock client_socket=/home/austin/.config/herdr/herdr-client.sock
+2026-11-25T17:53:52.882017Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=4465
+2026-11-25T17:53:53.130118Z  INFO herdr::logging: update available event="update.available" subsystem="update" outcome="ok" version="0.9.5"
+2026-11-25T17:53:53.130139Z  INFO herdr::update: new stable build available at https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-linux-x86_64
+2026-11-25T17:53:53.130324Z  INFO herdr::update: auto-update check: 0.9.5 available, waiting for explicit install
+2026-11-25T17:59:35.746622Z  INFO herdr::server::headless::lifecycle: server shutdown initiated
+2026-11-25T17:59:35.796726Z  INFO herdr::server::headless::lifecycle: completing server shutdown
+2026-11-25T17:59:35.796850Z  INFO herdr::logging: session cleared event="persist.clear" subsystem="persist" outcome="ok" path=/home/austin/.config/herdr/session.json
+2026-11-25T17:59:35.796864Z  INFO herdr::server::headless: headless server exiting
+2026-11-25T17:59:35.797231Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=4465
+2026-11-25T18:00:25.792898Z  INFO herdr::api::server: api server listening path=/home/austin/.config/herdr/herdr.sock
+2026-11-25T18:00:25.794553Z  INFO herdr::persist::io: session file is missing event="persist.restore" subsystem="persist" outcome="missing" path=/home/austin/.config/herdr/session.json
+2026-11-25T18:00:25.794587Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=50000000
+2026-11-25T18:00:25.857362Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T18:00:25.857708Z  INFO herdr::server::headless: client protocol socket listening path=/home/austin/.config/herdr/herdr-client.sock
+2026-11-25T18:00:25.857751Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/home/austin/.config/herdr/herdr.sock client_socket=/home/austin/.config/herdr/herdr-client.sock
+2026-11-25T18:00:25.857774Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=1243
+2026-11-25T18:00:25.968215Z  INFO herdr::logging: update available event="update.available" subsystem="update" outcome="ok" version="0.9.5"
+2026-11-25T18:00:25.968242Z  INFO herdr::update: new stable build available at https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-linux-x86_64
+2026-11-25T18:00:25.968474Z  INFO herdr::update: auto-update check: 0.9.5 available, waiting for explicit install
+2026-11-25T18:08:23.840492Z  INFO herdr::server::headless::lifecycle: server shutdown initiated
+2026-11-25T18:08:23.890594Z  INFO herdr::server::headless::lifecycle: completing server shutdown
+2026-11-25T18:08:23.890719Z  INFO herdr::logging: session cleared event="persist.clear" subsystem="persist" outcome="ok" path=/home/austin/.config/herdr/session.json
+2026-11-25T18:08:23.890728Z  INFO herdr::server::headless: headless server exiting
+2026-11-25T18:08:23.891281Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=1243
+2026-11-25T18:08:32.889558Z  INFO herdr::api::server: api server listening path=/home/austin/.config/herdr/herdr.sock
+2026-11-25T18:08:32.890514Z  INFO herdr::persist::io: session file is missing event="persist.restore" subsystem="persist" outcome="missing" path=/home/austin/.config/herdr/session.json
+2026-11-25T18:08:32.890553Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=50000000
+2026-11-25T18:08:32.948236Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T18:08:32.948577Z  INFO herdr::server::headless: client protocol socket listening path=/home/austin/.config/herdr/herdr-client.sock
+2026-11-25T18:08:32.948849Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/home/austin/.config/herdr/herdr.sock client_socket=/home/austin/.config/herdr/herdr-client.sock
+2026-11-25T18:08:32.948874Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=5895
+2026-11-25T18:08:33.163222Z  INFO herdr::logging: update available event="update.available" subsystem="update" outcome="ok" version="0.9.5"
+2026-11-25T18:08:33.163248Z  INFO herdr::update: new stable build available at https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-linux-x86_64
+2026-11-25T18:08:33.163447Z  INFO herdr::update: auto-update check: 0.9.5 available, waiting for explicit install
+2026-11-25T18:11:15.352982Z  INFO herdr::server::headless::lifecycle: server shutdown initiated
+2026-11-25T18:11:15.403073Z  INFO herdr::server::headless::lifecycle: completing server shutdown
+2026-11-25T18:11:15.403181Z  INFO herdr::logging: session cleared event="persist.clear" subsystem="persist" outcome="ok" path=/home/austin/.config/herdr/session.json
+2026-11-25T18:11:15.403191Z  INFO herdr::server::headless: headless server exiting
+2026-11-25T18:11:15.403709Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=5895
+2026-11-25T18:11:47.863106Z  INFO herdr::api::server: api server listening path=/home/austin/.config/herdr/herdr.sock
+2026-11-25T18:11:47.866632Z  INFO herdr::persist::io: session file is missing event="persist.restore" subsystem="persist" outcome="missing" path=/home/austin/.config/herdr/session.json
+2026-11-25T18:11:47.866660Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=50000000
+2026-11-25T18:11:47.929441Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T18:11:47.929750Z  INFO herdr::server::headless: client protocol socket listening path=/home/austin/.config/herdr/herdr-client.sock
+2026-11-25T18:11:47.929785Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/home/austin/.config/herdr/herdr.sock client_socket=/home/austin/.config/herdr/herdr-client.sock
+2026-11-25T18:11:47.929807Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=1243
+2026-11-25T18:11:48.183221Z  INFO herdr::logging: update available event="update.available" subsystem="update" outcome="ok" version="0.9.5"
+2026-11-25T18:11:48.183245Z  INFO herdr::update: new stable build available at https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-linux-x86_64
+2026-11-25T18:11:48.183472Z  INFO herdr::update: auto-update check: 0.9.5 available, waiting for explicit install
+2026-12-06T20:22:08.208413Z  INFO herdr::server::headless::lifecycle: server shutdown initiated
+2026-12-06T20:22:08.267126Z  INFO herdr::server::headless::lifecycle: completing server shutdown
+2026-12-06T20:22:08.267829Z  INFO herdr::logging: session cleared event="persist.clear" subsystem="persist" outcome="ok" path=/home/austin/.config/herdr/session.json
+2026-12-06T20:22:08.267854Z  INFO herdr::server::headless: headless server exiting
+2026-12-06T20:22:08.268537Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=1243
