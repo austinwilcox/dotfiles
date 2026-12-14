@@ -162,3 +162,5 @@ _tl_complete() {
 }
 complete -o default -F _tl_complete tl
 # <<< trunkline completions <<<
+
+eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"

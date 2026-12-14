@@ -22,30 +22,30 @@ return {
           daily_notes = { folder = "10-journals" },
         },
       },
-      {
-        name = "arbinger",
-        path = "~/ArbingerObsidianVault",
-        overrides = {
-          templates = { folder = "Templates" },
-          daily_notes = { folder = "Daily" },
-        },
-      },
-      {
-        name = "blog",
-        path = "~/theaustinwilcox",
-        overrides = {
-          templates = { folder = "templates" },
-          daily_notes = { folder = vim.NIL },
-        },
-      },
-      {
-        name = "blog-src",
-        path = "~/Software/theAustinWilcox",
-        overrides = {
-          templates = { folder = "templates" },
-          daily_notes = { folder = vim.NIL },
-        },
-      },
+      -- {
+      --   name = "arbinger",
+      --   path = "~/ArbingerObsidianVault",
+      --   overrides = {
+      --     templates = { folder = "Templates" },
+      --     daily_notes = { folder = "Daily" },
+      --   },
+      -- },
+      -- {
+      --   name = "blog",
+      --   path = "~/theaustinwilcox",
+      --   overrides = {
+      --     templates = { folder = "templates" },
+      --     daily_notes = { folder = vim.NIL },
+      --   },
+      -- },
+      -- {
+      --   name = "blog-src",
+      --   path = "~/Software/theAustinWilcox",
+      --   overrides = {
+      --     templates = { folder = "templates" },
+      --     daily_notes = { folder = vim.NIL },
+      --   },
+      -- },
     })
 
     require("obsidian").setup({
